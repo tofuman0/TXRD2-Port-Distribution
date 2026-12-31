@@ -22,10 +22,7 @@ Built and checked on Ubuntu 24.04 under WSL with software Vulkan. Requires compa
 - Source revision 00757ef55480cac81000fc27a37f992f4827dd29
 - TAR.GZ SHA-256 2b9fc6ce4fc3591ae0a481c0ad5251d34aabe46020edce6e6d7015be584d8277
 
-Actual Linux player captures from this build follow.
-
-![Linux title](screenshots/linux-title.png)
-![Linux name entry](screenshots/linux-name-entry.png)
+Matched Windows and Linux screenshots appear below.
 
 ## Getting started
 
@@ -52,11 +49,13 @@ Press Enter to skip startup and again at the title. Use arrows or the D-pad to n
 
 ## Screenshots
 
-![Startup](screenshots/startup.png)
-![Garage](screenshots/garage.png)
-![Time Attack](screenshots/gameplay.png)
+| Screen | Windows | Linux |
+| --- | --- | --- |
+| Startup | ![Windows startup](screenshots/startup.png) | ![Linux startup](screenshots/linux-startup.png) |
+| Conquest Garage | ![Windows garage](screenshots/garage.png) | ![Linux garage](screenshots/linux-garage.png) |
+| Time Attack | ![Windows Time Attack](screenshots/gameplay.png) | Matching Linux gameplay capture pending. |
 
-All screenshots show earlier development builds.
+Windows captures show an earlier development build. Linux captures show 2026.0.4.1213 under Ubuntu 24.04 WSL.
 
 ## Third-party software
 
