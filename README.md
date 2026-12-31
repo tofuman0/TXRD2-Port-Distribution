@@ -4,12 +4,12 @@ An unofficial fan project by Tofuman. Tofuman and this project are unaffiliated 
 
 ## Windows x64
 
-**[Download 2026.0.4.1206 for Windows](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2026.0.4.1206-Windows-x64.zip)** (8.73 MiB)
+**[Download 2026.0.4.1207 for Windows](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2026.0.4.1207-Windows-x64.zip)** (8.73 MiB)
 
-This first Windows development build includes Conquest, Record Challenge, Record Tour and VS. Some car reflections and menu transitions still differ from the original. Back up saves before updating.
+This Windows development build fixes a muffler preview error in the Parts Shop and adds car loading animations in Record Tour and VS. Some car reflections and menu transitions still differ from the original. Back up saves before updating.
 
-- Source revision `a3745d3c693df1ada1dd3a0f394b148692231ef6`
-- ZIP SHA-256 `99d5245f7059f223e60b9633f8d1a92940a0e442e2db446f2f72aa7a44964ca8`
+- Source revision `16fc29241be9c9f0817f771b3cb225926cf9fa4e`
+- ZIP SHA-256 `b0004c2ac72553b791b3a4d4c542be6b51d32afc4ec20fc474cda0b8ccbfe1f4`
 
 ## Getting started
 
@@ -40,7 +40,7 @@ Press Enter to skip startup and again at the title. Use arrows or the D-pad to n
 ![Garage](screenshots/garage.png)
 ![Time Attack](screenshots/gameplay.png)
 
-Garage and Time Attack show earlier development builds.
+All screenshots show earlier development builds.
 
 ## Third-party software
 
