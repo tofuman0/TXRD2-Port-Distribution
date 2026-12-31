@@ -1,0 +1,6 @@
+TXRD2 uses dynamically linked FFmpeg 9.1 under LGPL 2.1 or later.
+Source and configuration: https://github.com/tofuman0/TXRD2-Port-Distribution/tree/main/third-party
+The FFmpeg DLLs may be replaced with compatible builds.
+SDL 3.4.10, cJSON and MinGW runtime notices are included here.
+./configure --prefix=../install --target-os=mingw32 --arch=x86_64 --cc=gcc --cxx=g++ --disable-autodetect --disable-everything --disable-programs --disable-doc --disable-network --disable-static --enable-shared --disable-avdevice --disable-avfilter --disable-swresample --enable-avformat --enable-avcodec --enable-avutil --enable-swscale --enable-demuxer='mpegps,mpegvideo' --enable-decoder=mpeg2video --enable-parser=mpegvideo --enable-protocol=file --enable-d3d11va --enable-hwaccel=mpeg2_d3d11va --enable-hwaccel=mpeg2_d3d11va2 --disable-debug --enable-stripping --extra-ldflags=-static-libgcc
+make && make install
