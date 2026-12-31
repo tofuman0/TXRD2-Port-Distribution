@@ -1,0 +1,5 @@
+Linux FFmpeg 9.1, LGPL 2.1 or later. Source is ffmpeg-9.1.tar.xz in this directory.
+Configuration
+--prefix=/mnt/c/Users/Danny/Documents/Source/TXRD2/build/linux-release/dependencies/ffmpeg/install --cc=cc --cxx=c++ --disable-autodetect --disable-everything --disable-programs --disable-doc --disable-network --disable-static --enable-shared --enable-pic --disable-avdevice --disable-avfilter --disable-swresample --enable-avformat --enable-avcodec --enable-avutil --enable-swscale --enable-demuxer='mpegps,mpegvideo' --enable-decoder=mpeg2video --enable-parser=mpegvideo --enable-protocol=file --enable-libdrm --enable-vaapi --enable-hwaccel=mpeg2_vaapi --enable-rpath --disable-debug --enable-optimizations --enable-stripping
+make && make install
+
