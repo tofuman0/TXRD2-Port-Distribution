@@ -4,12 +4,12 @@ An unofficial fan project by Tofuman. Tofuman and this project are unaffiliated 
 
 ## Windows x64
 
-**[Download 2026.0.4.1207 for Windows](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2026.0.4.1207-Windows-x64.zip)** (8.73 MiB)
+**[Download 2026.0.4.1212 for Windows](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2026.0.4.1212-Windows-x64.zip)** (8.74 MiB)
 
-This Windows development build fixes a muffler preview error in the Parts Shop and adds car loading animations in Record Tour and VS. Some car reflections and menu transitions still differ from the original. Back up saves before updating.
+This Windows development build restores the Gymkhana course map, corrects the direction arrow, level and timer displays, and keeps gauges readable during the countdown. Some car reflections and menu transitions still differ from the original. Back up saves before updating.
 
-- Source revision `16fc29241be9c9f0817f771b3cb225926cf9fa4e`
-- ZIP SHA-256 `b0004c2ac72553b791b3a4d4c542be6b51d32afc4ec20fc474cda0b8ccbfe1f4`
+- Source revision `915c5ee002f26d300bc6c4ae478066ddb42750da`
+- ZIP SHA-256 `830eaedefd74197478cb0452b92838e33f753974fd7685a9ad31ca317be796d3`
 
 ## Getting started
 
