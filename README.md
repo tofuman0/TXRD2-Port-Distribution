@@ -4,23 +4,23 @@ An unofficial fan project by Tofuman. Tofuman and this project are unaffiliated 
 
 ## Windows x64
 
-**[Download 2026.0.4.1212 for Windows](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2026.0.4.1212-Windows-x64.zip)** (8.74 MiB)
+**[Download 2027.0.4.1216 for Windows](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2027.0.4.1216-Windows-x64.zip)** (8.74 MiB)
 
-This Windows development build restores the Gymkhana course map, corrects the direction arrow, level and timer displays, and keeps gauges readable during the countdown. Some car reflections and menu transitions still differ from the original. Back up saves before updating.
+This development build adds a WIDESCREEN ON/OFF option under Options → Game Config → page 2. Confirm the page to apply it; leaving Options saves the choice in settings.json. Some car reflections and menu transitions still differ from the original. Back up saves before updating.
 
-- Source revision `915c5ee002f26d300bc6c4ae478066ddb42750da`
-- ZIP SHA-256 `830eaedefd74197478cb0452b92838e33f753974fd7685a9ad31ca317be796d3`
+- Source revision `ee0bbbb8b24d044c17a26896fcd5745c1a9c415e`
+- ZIP SHA-256 `bcda6fb12d550a8e1107433a511e67aedcc9b622882e19d2c305c209d97ef848`
 
 ## Linux x86-64
 
-**[Download 2026.0.4.1214 for Linux](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2026.0.4.1214-Linux-x64.tar.gz)**
+**[Download 2027.0.4.1216 for Linux](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2027.0.4.1216-Linux-x64.tar.gz)**
 
 Extract the archive and run ./run.sh. Put your US SLUS-21394 ISO or extracted game files in data, or pass --data /path/to/data. Back up Save and settings.json before updating.
 
 Built and checked on Ubuntu 24.04 under WSL with software Vulkan. Requires compatible glibc, libstdc++, OpenSSL 3, VA-API, DRM and Vulkan drivers. Hardware movie decoding is attempted first, with software decoding used if initialization or the first decoded frame fails. Version 1214 addresses startup failures where VA-API initializes but rejects the first movie packet. SteamOS hardware retesting remains outstanding. Startup and keyboard menu navigation were checked. Native Linux hardware performance, controllers and gameplay remain unqualified.
 
-- Source revision d585cc759a5bc7b845c11662b770c99215086438
-- TAR.GZ SHA-256 f76f53b68a4b33ab8418f0ebd05038592cb568b9422549b96de4c164f5ed32ee
+- Source revision ee0bbbb8b24d044c17a26896fcd5745c1a9c415e
+- TAR.GZ SHA-256 833a66c4d817553dbbd3e53863a8e83bbd003d27ae8c53ee2351d1d601207e55
 
 Matched Windows and Linux screenshots appear below.
 
