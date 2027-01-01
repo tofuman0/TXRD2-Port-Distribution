@@ -13,14 +13,14 @@ This Windows development build restores the Gymkhana course map, corrects the di
 
 ## Linux x86-64
 
-**[Download 2026.0.4.1213 for Linux](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2026.0.4.1213-Linux-x64.tar.gz)**
+**[Download 2026.0.4.1214 for Linux](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2026.0.4.1214-Linux-x64.tar.gz)**
 
 Extract the archive and run ./run.sh. Put your US SLUS-21394 ISO or extracted game files in data, or pass --data /path/to/data. Back up Save and settings.json before updating.
 
-Built and checked on Ubuntu 24.04 under WSL with software Vulkan. Requires compatible glibc, libstdc++, OpenSSL 3, VA-API, DRM and Vulkan drivers. Hardware movie decoding is attempted first, with software decoding used if initialization fails. Startup and keyboard menu navigation were checked. Native Linux hardware performance, controllers and gameplay remain unqualified.
+Built and checked on Ubuntu 24.04 under WSL with software Vulkan. Requires compatible glibc, libstdc++, OpenSSL 3, VA-API, DRM and Vulkan drivers. Hardware movie decoding is attempted first, with software decoding used if initialization or the first decoded frame fails. Version 1214 addresses startup failures where VA-API initializes but rejects the first movie packet. SteamOS hardware retesting remains outstanding. Startup and keyboard menu navigation were checked. Native Linux hardware performance, controllers and gameplay remain unqualified.
 
-- Source revision 00757ef55480cac81000fc27a37f992f4827dd29
-- TAR.GZ SHA-256 2b9fc6ce4fc3591ae0a481c0ad5251d34aabe46020edce6e6d7015be584d8277
+- Source revision d585cc759a5bc7b845c11662b770c99215086438
+- TAR.GZ SHA-256 f76f53b68a4b33ab8418f0ebd05038592cb568b9422549b96de4c164f5ed32ee
 
 Matched Windows and Linux screenshots appear below.
 
