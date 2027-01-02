@@ -4,9 +4,9 @@ An unofficial fan project by Tofuman. Tofuman and this project are unaffiliated 
 
 ## Windows x64
 
-**[Download 2027.0.4.1255 for Windows](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2027.0.4.1255-Windows-x64.zip)** (8.79 MiB)
+**[Download 2027.0.4.1256 for Windows](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2027.0.4.1256-Windows-x64.zip)** (8.79 MiB)
 
-The road minimap now draws the route and car markers at the selected game resolution. Bends and arrows look sharper while the map keeps its original size and zoom. Gymkhana uses separate artwork and is unchanged. This build also includes the fix for misplaced start and finish lines in shorter races.
+With **Engine Improvements** enabled, brief losses of grip are less likely to leave tyre marks. Marks now start after about 167 ms of sustained slip above 4 m/s. Once a slide starts, the trail continues above 2.5 m/s so small changes in grip don't break up the line. The same rules apply in replays. Standard handling is unchanged.
 
 Back up `Save` and `settings.json` before updating.
 
@@ -15,10 +15,10 @@ Back up `Save` and `settings.json` before updating.
 - **Engine Improvements** and **Billowing Tyre Smoke** are experimental and default to off. Engine Improvements changes steering, tyre heat and grip, handbrake response, automatic shifts and tyre marks. Billowing Tyre Smoke adds larger, longer-lasting smoke clouds.
 - **Pause → Controller Settings** lets you adjust steering and trigger response with either handling mode. Changes are saved in `settings.json`.
 
-The minimap was checked in Terada’s Hakone race at 1080p in both 4:3 and 16:9. Its render size also updated correctly when switching between 720p, 1080p and 4K. Other races still need player testing. Some reflections and menu transitions still differ from the original.
+Focused tyre mark checks passed, and live driving and replay matched over 480 simulation steps. Feedback on the appearance of tyre marks during races is welcome. Some reflections and menu transitions still differ from the original.
 
-- Source revision `699c4ea3bcf010e4a50d5c907fe33b430a64b6b1`
-- ZIP SHA-256 `418c1bc84774d9ed269b06fe1359328a49ebb97d097c9b3f5a92f3ae493314fd`
+- Source revision `e6e7e50aa6b0e43cd76a951e2ac0be3cf14a9a54`
+- ZIP SHA-256 `6103fd3f8ee2e6f5efbd328f3951f1d14601ccd590fd32b7dd6f83743f45bfb0`
 
 ## Linux x86-64
 
