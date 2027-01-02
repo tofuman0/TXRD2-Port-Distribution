@@ -4,9 +4,9 @@ An unofficial fan project by Tofuman. Tofuman and this project are unaffiliated 
 
 ## Windows x64
 
-**[Download 2027.0.4.1256 for Windows](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2027.0.4.1256-Windows-x64.zip)** (8.79 MiB)
+**[Download 2027.0.4.1258 for Windows](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2027.0.4.1258-Windows-x64.zip)** (8.80 MiB)
 
-With **Engine Improvements** enabled, brief losses of grip are less likely to leave tyre marks. Marks now start after about 167 ms of sustained slip above 4 m/s. Once a slide starts, the trail continues above 2.5 m/s so small changes in grip don't break up the line. The same rules apply in replays. Standard handling is unchanged.
+The original pink chequered **ACTION** lines now mark scoring zones on the road in CA Attack, Conquest CA events and VS CA King. Shorter routes show only the markers for complete zones within the race.
 
 Back up `Save` and `settings.json` before updating.
 
@@ -15,10 +15,10 @@ Back up `Save` and `settings.json` before updating.
 - **Engine Improvements** and **Billowing Tyre Smoke** are experimental and default to off. Engine Improvements changes steering, tyre heat and grip, handbrake response, automatic shifts and tyre marks. Billowing Tyre Smoke adds larger, longer-lasting smoke clouds.
 - **Pause → Controller Settings** lets you adjust steering and trigger response with either handling mode. Changes are saved in `settings.json`.
 
-Focused tyre mark checks passed, and live driving and replay matched over 480 simulation steps. Feedback on the appearance of tyre marks during races is welcome. Some reflections and menu transitions still differ from the original.
+We checked the same downhill bend in Hakone with and without CA scoring. The pink line appeared only with CA scoring enabled. Full races, replays and split-screen views still need player testing for this change. Some reflections and menu transitions still differ from the original.
 
-- Source revision `e6e7e50aa6b0e43cd76a951e2ac0be3cf14a9a54`
-- ZIP SHA-256 `6103fd3f8ee2e6f5efbd328f3951f1d14601ccd590fd32b7dd6f83743f45bfb0`
+- Source revision `df93ad1588fe3d2f6f93fdc48f5fc925ba2b82a5`
+- ZIP SHA-256 `1eacfab0d827b106d0dda4268278e1780c8819fc8f948ff9af1e3902c9bb553b`
 
 ## Linux x86-64
 
