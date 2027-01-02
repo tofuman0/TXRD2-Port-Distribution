@@ -4,18 +4,19 @@ An unofficial fan project by Tofuman. Tofuman and this project are unaffiliated 
 
 ## Windows x64
 
-**[Download 2027.0.4.1253 for Windows](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2027.0.4.1253-Windows-x64.zip)** (8.79 MiB)
+**[Download 2027.0.4.1254 for Windows](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2027.0.4.1254-Windows-x64.zip)** (8.79 MiB)
 
-This development build fixes the Conquest Parts Shop error after choosing **Equip** when buying wheels. Back up `Save` and `settings.json` before updating.
+This development build puts the start and finish lines at the correct race sections. In shorter races such as Terada’s Hakone battle, the FINISH banner and chequered road stripe now appear where the timer stops. Back up `Save` and `settings.json` before updating.
 
+- **Options → Game Config → Course Guide** controls the minimap independently of the Course Bar.
 - **Options → Game Config → page 2** lets you choose Auto, D3D12 or Vulkan under Renderer. Restart the game to apply the change. If the preferred renderer fails to start, the game tries the other one.
 - **Engine Improvements** and **Billowing Tyre Smoke** are experimental and default to off. Engine Improvements changes steering, tyre heat and grip, handbrake response, automatic shifts and tyre marks. Billowing Tyre Smoke adds larger, longer-lasting smoke clouds.
 - **Pause → Controller Settings** lets you adjust steering and trigger response with either handling mode. Changes are saved in `settings.json`.
 
-The extracted Windows package reached Press Start using a US disc image. A separate wheel purchase check verified fitting both axles and the resulting CP balance. Some reflections and menu transitions still differ from the original.
+The extracted Windows package reached the New Game menu using a US disc image. A separate check confirmed the finish banner, road stripe and both minimap markers in Terada’s race. Other races still need player testing. Some reflections and menu transitions still differ from the original.
 
-- Source revision `1c2ffc6564560fe3e10cffa06f179dcd19f6cf2b`
-- ZIP SHA-256 `85be8587a7cb6f2cf7c7be8a485cd71f5d84331cf475c4ec45ad426e8246faed`
+- Source revision `629fdb9a44e8e30d18600ba445701546a70d58f9`
+- ZIP SHA-256 `01c6bcd049056e3476405ceec1c5c540971c746dcc6272d18862df9a6f3bc3ec`
 
 ## Linux x86-64
 
