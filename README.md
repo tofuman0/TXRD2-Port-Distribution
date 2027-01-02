@@ -4,12 +4,18 @@ An unofficial fan project by Tofuman. Tofuman and this project are unaffiliated 
 
 ## Windows x64
 
-**[Download 2027.0.4.1216 for Windows](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2027.0.4.1216-Windows-x64.zip)** (8.74 MiB)
+**[Download 2027.0.4.1253 for Windows](https://raw.githubusercontent.com/tofuman0/TXRD2-Port-Distribution/main/downloads/txrd2-2027.0.4.1253-Windows-x64.zip)** (8.79 MiB)
 
-This development build adds a WIDESCREEN ON/OFF option under Options → Game Config → page 2. Confirm the page to apply it; leaving Options saves the choice in settings.json. Some car reflections and menu transitions still differ from the original. Back up saves before updating.
+This development build fixes the Conquest Parts Shop error after choosing **Equip** when buying wheels. Back up `Save` and `settings.json` before updating.
 
-- Source revision `ee0bbbb8b24d044c17a26896fcd5745c1a9c415e`
-- ZIP SHA-256 `bcda6fb12d550a8e1107433a511e67aedcc9b622882e19d2c305c209d97ef848`
+- **Options → Game Config → page 2** lets you choose Auto, D3D12 or Vulkan under Renderer. Restart the game to apply the change. If the preferred renderer fails to start, the game tries the other one.
+- **Engine Improvements** and **Billowing Tyre Smoke** are experimental and default to off. Engine Improvements changes steering, tyre heat and grip, handbrake response, automatic shifts and tyre marks. Billowing Tyre Smoke adds larger, longer-lasting smoke clouds.
+- **Pause → Controller Settings** lets you adjust steering and trigger response with either handling mode. Changes are saved in `settings.json`.
+
+The extracted Windows package reached Press Start using a US disc image. A separate wheel purchase check verified fitting both axles and the resulting CP balance. Some reflections and menu transitions still differ from the original.
+
+- Source revision `1c2ffc6564560fe3e10cffa06f179dcd19f6cf2b`
+- ZIP SHA-256 `85be8587a7cb6f2cf7c7be8a485cd71f5d84331cf475c4ec45ad426e8246faed`
 
 ## Linux x86-64
 
